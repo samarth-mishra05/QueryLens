@@ -1,0 +1,64 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Frontend dependencies
+node_modules/
+.vite/
+
+# Local databases and vector storage
+*.db
+*.sqlite
+*.sqlite3
+qdrant_storage/
+chroma_db/
+
+# Local AI models and embeddings
+models/cache/
+embeddings_cache/
+*.safetensors
+*.onnx
+
+# Private data and uploaded documents
+data/raw/
+data/uploads/
+data/private/
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+
+# Testing and coverage
+.coverage
+htmlcov/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
